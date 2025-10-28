@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="card">
+    <h1>Countdown Timer</h1>
+    <p class="howto">
+      Type a future date & time, hit "Start", and this app will live-update
+      Days / Hours / Minutes / Seconds until that moment.
+      <br><br>
+      Great as a mini JavaScript project on GitHub.
+    </p>
+
+    <label class="label">
+      Target Date & Time
+      <input id="target" type="datetime-local" class="input"/>
+    </label>
+
+    <button id="startBtn" class="btn">Start ⏱</button>
+
+    <section id="output" class="output">
+      <div><span id="days">0</span><small>Days</small></div>
+      <div><span id="hours">0</span><small>Hours</small></div>
+      <div><span id="minutes">0</span><small>Minutes</small></div>
+      <div><span id="seconds">0</span><small>Seconds</small></div>
+    </section>
+
+    <footer class="footer">
+      <p>Vanilla HTML/CSS/JS — no frameworks.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
